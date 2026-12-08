@@ -1,0 +1,9 @@
+tôi cần tạo 1 trang web đơn giản dành cho xét nghiệm với các trang
+<trang chủ> giới thiệu phần mềm lpsoft </>
+<Tính toán kết quả> chọn xét nghiệm
+    chủ yếu là độ lọc cầu thận, ô nhập cre, năm sinh, giới tính, đơn vị , nút tính toán
+ </>
+
+<> gộp pdf</>
+<> tách pdf</>
+<> convert pdf</>
